@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista Ligada - Projeto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="tag">Estrutura de Dados</span>
+      <h1>Implementação de Listas Ligadas</h1>
+      <p>Adicione, remova e consulte elementos de uma lista simplesmente ligada.</p>
+    </header>
+
+    <section class="panel">
+      <h2>操作ções da lista</h2>
+      <div class="form-grid">
+        <label>Valor
+          <input id="valueInput" type="text" placeholder="Digite um valor">
+        </label>
+        <button id="addStartBtn">Inserir no início</button>
+        <button id="addEndBtn">Inserir no final</button>
+        <button id="removeBtn" class="danger">Remover valor</button>
+        <button id="searchBtn" class="secondary">Buscar valor</button>
+        <button id="clearBtn" class="outline">Limpar lista</button>
+      </div>
+      <p id="message" class="message" aria-live="polite">A lista está vazia. Adicione um elemento para começar.</p>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><h2>Visualização da lista</h2><p>Os nós são ligados por setas, na ordem em que serão percorridos.</p></div>
+        <span id="count" class="count">0 elementos</span>
+      </div>
+      <div id="listView" class="list-view">
+        <div class="empty">NULL</div>
+      </div>
+      <div class="stats">
+        <div><span>Primeiro nó (head)</span><strong id="headValue">NULL</strong></div>
+        <div><span>Último nó (tail)</span><strong id="tailValue">NULL</strong></div>
+        <div><span>Tamanho</span><strong id="sizeValue">0</strong></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Percorrer a lista</h2>
+      <p class="hint">A operação percorre os nós desde o início até encontrar NULL.</p>
+      <button id="traverseBtn" class="secondary">Exibir sequência</button>
+      <p id="traverseResult" class="result">A sequência aparecerá aqui.</p>
+    </section>
+
+    <footer>Projeto demonstrativo de lista simplesmente ligada • HTML, CSS e JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
